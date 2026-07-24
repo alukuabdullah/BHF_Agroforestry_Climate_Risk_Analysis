@@ -129,7 +129,7 @@ Single-page Power BI dashboard covering:
 - Monthly Risk Profile (drought risk rate & heat stress rate by month)
 - Early vs Recent Decade Comparison table (temp, drought rate, heat rate)
 
-![BHF Climate Risk Dashboard](kwali-climate-dashboard.png)
+![BHF Climate Risk Dashboard](BHF-climate-dashboard.png)
 
 ### Tools Used
 - **Open-Meteo (website CSV export)**  -  data ingestion
